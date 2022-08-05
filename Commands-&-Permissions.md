@@ -1,6 +1,7 @@
 # Commands
 
 ## Company Management
+
 **Company Menu**\
 `/company`\
 The base command to manage the own company
@@ -18,12 +19,14 @@ Permission: none\
 `/company kick <player>`
 
 ## Order Management
+
 **Order Menu**\
 `/order`\
 Open the order menu.\
 _To create a order a user needs the `companies.orders.create` permission_
 
 ## Admin Commands
+
 **Recalculate Company Levels**\
 `/companyadmin calclevel`\
 Permission: `company.admin.calclevel`
@@ -51,3 +54,16 @@ Permission: `company.admin.transferowner`\
 _When the company name includes spaces, "quote" the name._
 
 # Permissions
+
+| Permission                    | Description                                         |
+|-------------------------------|-----------------------------------------------------|
+| companies.orders.create       | Create orders.                                      |
+| companies.orders.limit.x      | Overrides the config setting userSettings.maxOrders |
+| companies.company.create      | Create a company                                    |
+| companies.company.join        | Join a company                                      |
+| companies.admin.calclevel     | Recalculate command level                           |
+| companies.admin.delete        | Delete a company                                    |
+| companies.admin.level         | Manage company level                                |
+| companies.admin.reload        | Reload the plugin                                   |
+| companies.admin.rename        | Rename a company                                    |
+| companies.admin.transferowner | Transfer company ownership                          |
