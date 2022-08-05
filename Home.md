@@ -16,7 +16,7 @@ After the order is delivered by the company, the participating players receive t
 
 Limits and settings are customizable. It also provides a API and integrates vault for easy communication with other plugins.
 
-## Featurelist:
+## Featurelist
 * Create companies with your friends
 * Level up your company to increase the max size and the number of parallel orders.
 * Search matching orders and deliver the required items together with your company.
