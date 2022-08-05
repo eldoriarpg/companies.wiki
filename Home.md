@@ -18,6 +18,7 @@ Limits and settings are customizable. It also provides a API and integrates vaul
 
 ## Featurelist:
 * Create companies with your friends
+* Level up your company to increase the max size and the number of parallel orders.
 * Search matching orders and deliver the required items together with your company.
 * Create orders for the items you need
 * Use rich Text UIs to navigate through the plugin features
