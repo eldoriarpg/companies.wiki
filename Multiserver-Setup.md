@@ -17,8 +17,10 @@ The settings will be uploaded or downloaded on the restart of a node/server.
 
 The content of `config.yml`, `company.yml`, `order.yml` and `user.yml` will be synced. Database and node settings not.
 
-## Side effects
+## Side effects/Limitations
 Expired orders will be only checked on the primary node.
+
+All nodes/servers must use the same version. If you update your primary node you have to update all your secondary nodes as well.
 
 Users will only receive messages of events happening on their server. Events from other servers will be shown when joining another server or re-logging. (This will be changed in the future)
 
