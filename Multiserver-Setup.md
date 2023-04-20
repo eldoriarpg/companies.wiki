@@ -6,7 +6,7 @@ The plugin must use mariadb or postgresql. You can not run in multiserver mode w
 ## Node Types
 Each server will be of a node type. There can be only one node marked as `PRIMARY`. All other servers have to be marked as `SECONDARY`.
 
-The node type is defined in the node.yml file. 
+The node type is defined in the `node.yml` file. 
 
 ## Settings syncing
 Secondary nodes will copy the settings of the primary node. You can also use `companyadmin syncconfiguration` to force the sync. This will upload the settings on the primary node or download them when executed on a secondary node.
