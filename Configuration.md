@@ -1,74 +1,63 @@
-```yaml
-# Logging level. Don't change until asked to. Might spam your log.
-debug: INFO
-# Settings for companies
-companySettings:
-  ==: de.eldoria.companies.configuration.elements.CompanySettings
-  # Hours to deliver a order after accepting it
-  deliveryHours: 48
-  # Price to found a new company
-  foudingPrice: 20000.0
-  # Price to rename a company
-  renamePrice: 10000.0
-  # Number of orders to subtract when a order expires
-  expiredOrderPenalty: 3
-  # Numers of orders to subtract when a order get aborted
-  abortedOrderPenalty: 3
-  # Manage company level. this can be done ingame and it is highly advised to do so.
-  level:
-  - ==: de.eldoria.companies.configuration.elements.companylevel.CompanyLevel
-    levelName: Small Company
-    requirement:
-      ==: de.eldoria.companies.configuration.elements.companylevel.LevelRequirement
-      orderCount: 0
-      earnedMoney: 0.0
-      deliveredItems: 0
-      memberCount: 0
-    settings:
-      ==: de.eldoria.companies.configuration.elements.companylevel.LevelSettings
-      maxMembers: 2
-      maxOrders: 3
-  - ==: de.eldoria.companies.configuration.elements.companylevel.CompanyLevel
-    levelName: Large Company
-    requirement:
-      ==: de.eldoria.companies.configuration.elements.companylevel.LevelRequirement
-      orderCount: 2
-      earnedMoney: 0.0
-      deliveredItems: 0
-      memberCount: 0
-    settings:
-      ==: de.eldoria.companies.configuration.elements.companylevel.LevelSettings
-      maxMembers: 20
-      maxOrders: 5
-# Settings for users
-userSettings:
-  ==: de.eldoria.companies.configuration.elements.UserSettings
-  # The default amount of orders a user can have. Can be overridden with companies.orders.limit.x
-  maxOrders: 7
-# Settings for order creation
-orderSetting:
-  ==: de.eldoria.companies.configuration.elements.OrderSettings
-  # Max amount of items of all materials combined
-  maxItems: 512
-  # max amount of different materials in one order
-  maxMaterials: 5
-  # The amount of hours until a unclaimed order gets removed.
-  maxUnclaimedHours: 168
-generalSettings:
-  ==: de.eldoria.companies.configuration.elements.GeneralSettings
-  # The amount in minutes, when the plugin should check for expired orders
-  orderCheckInterval: 60
-  # The language to use
-  language: en_US
-databaseSettings:
-  ==: de.eldoria.companies.configuration.elements.DatabaseSettings
-  # The storage type. Valid storage types are: SQLITE, MARIADB and POSTGRES.
-  storageType: MARIADB
-  host: localhost
-  port: '3306'
-  user: root
-  password: root
-  database: public
-  # Adjust this when using postgres
-  schema: public
+The plugin has several configuration files, allowing easy configuration.
+
+## config.yml
+Main configuration file
 ```
+generalSettings:
+  language: "en_US"
+  orderCheckInterval: 60 # The time in minutes the plugin checks for expired orders
+```
+
+## database.yml
+This file contains the database settings
+```yaml
+storageType: "mariadb" # Available types are mariadb, postgresql and sqlite
+host: "localhost"
+port: "3307"
+user: "root"
+password: "root"
+database: "public"
+schema: "public" # only relevant for postgres
+```
+
+## company.yml
+This file manages the settings for companies itself
+```
+level:  # The available level. Use the ingame command to change those
+- requirement:
+    orderCount: 5
+    earnedMoney: 1000.0
+    deliveredItems: 1000
+    memberCount: 3
+  settings:
+    maxMembers: 20
+    maxOrders: 5
+  level: 1
+  levelName: "Level 1"
+deliveryHours: 48 # The time in hours until a order has to be delivered after accepting it
+foundingPrice: 20000.0 # Price to start a company
+renamePrice: 10000.0 # Price to rename a company
+expiredOrderPenalty: 3 # The amount to subtract from the company order count when a order expires
+abortedOrderPenalty: 1 # The amount to subtract from the company order count when a order gets aborted
+```
+
+## order.yml
+Manages the settings for creation of an order
+```yaml
+maxItems: 512 # Max amount of items for the full order
+maxMaterials: 5 # Max amount of different materials
+maxUnclaimedHours: 168 # Amount in hours until a order gets removed and the money given back to the creator
+```
+
+## user.yml
+User settings
+```yaml
+maxOrders: 7 # The amount of orders a player can publish at the same time.
+```
+
+## node.yml
+This file contains important information when the plugin is running in multiserver mode. See the [multiserver setup page](Multiserver-Setup)
+```yaml
+nodeType: "PRIMARY" # Type of the node. Can be PRIMARY or SECONDARY
+nodeUid: "69900f1f-8481-4188-875e-54d3efe32ed3" # Unique id for this node.
+
