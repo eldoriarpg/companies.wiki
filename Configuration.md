@@ -2,7 +2,7 @@ The plugin has several configuration files, allowing easy configuration.
 
 ## config.yml
 Main configuration file
-```
+```yaml
 generalSettings:
   language: "en_US"
   orderCheckInterval: 60 # The time in minutes the plugin checks for expired orders
@@ -22,7 +22,7 @@ schema: "public" # only relevant for postgres
 
 ## company.yml
 This file manages the settings for companies itself
-```
+```yaml
 level:  # The available level. Use the ingame command to change those
 - requirement:
     orderCount: 5
