@@ -13,6 +13,10 @@ Secondary nodes will copy the settings of the primary node. You can also use `co
 
 The settings will be uploaded or downloaded on the restart of a node/server.
 
+## Switching the primary node
+
+To switch the primary node, set your current primary node as a secondary node and restart. Now set the new primary node to primary and restart it as well.
+
 ## Synced settings
 
 The content of `config.yml`, `company.yml`, `order.yml` and `user.yml` will be synced. Database and node settings not.
