@@ -31,5 +31,8 @@ The plugin is also able to run on multiple servers in parallel.
 * PlaceholderAPI integration
 * Developer API to hook into the plugin
 
+## Optional Dependencies
+* [PAPI](https://www.spigotmc.org/resources/6245/) for Placeholders
+* [ProtocolLib](https://www.spigotmc.org/resources/1997/) for the best experience with the text UIs. **This is highly recommended.**
 
 
