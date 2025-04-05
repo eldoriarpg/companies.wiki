@@ -4,8 +4,12 @@ The plugin has several configuration files, allowing easy configuration.
 Main configuration file
 ```yaml
 generalSettings:
-  language: "en_US"
+  language: "en_US" # used language
   orderCheckInterval: 60 # The time in minutes the plugin checks for expired orders
+  checkUpdates: true # enables the update check
+  messageBlocking: true # enables message blocking. Disable this if your chat is freezing
+  hooks:
+    placeholderapi: true # enables the placeholder api hook
 ```
 
 ## database.yml
