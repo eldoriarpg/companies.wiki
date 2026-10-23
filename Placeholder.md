@@ -1,6 +1,3 @@
-Following placeholders are available
+# Moved
 
-- **companies_company_name**: Name of the players company
-- **companies_company_size**: Member count of the players company
-- **companies_company_level**: Level of the players company
-- **companies_active_orders**: Number of active orders of the players company
+This page moved to the documentation: [Placeholders](https://docs.eldoria.de/companies/reference/placeholders)
